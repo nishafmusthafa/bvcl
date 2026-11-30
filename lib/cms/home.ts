@@ -9,8 +9,8 @@ export const homeSections = {
     description: "Opening headline, intro, buttons and the Trusted by client strip.",
     defaults: {
       eyebrow: "AI and business systems for UK businesses",
-      headline: "Build the system",
-      headlineAccent: "that runs your business.",
+      headline: "Building business systems",
+      headlineAccent: "for the future and beyond.",
       intro:
         "AI customer acquisition, HR, payroll and compliance, data and ERP, connected into one system. Every enquiry answered, every number in one place.",
       ctaLabel: "Book a free consultation",

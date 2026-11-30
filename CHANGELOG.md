@@ -3,6 +3,11 @@
 All notable changes to this project are documented here.
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [SemVer](https://semver.org/).
 
+## [0.9.1] - 2026-11-30
+
+### Changed
+- Hero headline: "Building business systems for the future and beyond." (was "Build the system that runs your business.")
+
 ## [0.9.0] - 2026-11-03
 
 ### Changed

@@ -74,3 +74,4 @@ Status: todo / doing / done / blocked. Newest items at the bottom.
 | T68 | Footer and legal wording: confirm the registered company name and number now the trading name has changed (with T36) | blocked | User |
 | T69 | Check Supabase admin lists (team, work, testimonials) for the old name | todo | Needs /admin access. Not in code, so not changed by T67 |
 | T70 | Move contact email off connect@bvcl.uk when a new mailbox exists | blocked | User |
+| T71 | Hero headline: "Building business systems for the future and beyond" | done | v0.9.1. tsc, lint (0 errors, 2 old warnings), build pass. Production server at 1440px and 375px: h1 reads the new line, accent on "for the future and beyond.", no sideways scroll, no console errors |
