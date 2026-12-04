@@ -391,7 +391,7 @@ export const beliefs = [
 ];
 
 export const contact = {
-  email: "connect@bvcl.uk",
+  email: "nishaf@bvcl.uk",
   phone: "07770 077784",
 };
 
