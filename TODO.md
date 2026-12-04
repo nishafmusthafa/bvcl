@@ -76,3 +76,5 @@ Status: todo / doing / done / blocked. Newest items at the bottom.
 | T70 | Move contact email off connect@bvcl.uk when a new mailbox exists | done | Superseded by T72 |
 | T71 | Hero headline: "Building business systems for the future and beyond" | done | v0.9.1. tsc, lint (0 errors, 2 old warnings), build pass. Production server at 1440px and 375px: h1 reads the new line, accent on "for the future and beyond.", no sideways scroll, no console errors |
 | T72 | Scafell site contact email: nishaf@bvcl.uk | done | v0.9.2. Footer email and mailto read from lib/content.ts; no other connect@bvcl.uk in site code. Verified on the Vercel production build |
+| T73 | Enquiry form error shows "[EMAIL ADDRESS]" | done | v0.9.3. Error now links contact.email. Verified on the Vercel production build |
+| T74 | Enquiry form fails: Supabase project rgkhwabydukoripmmuxn no longer resolves (ENOTFOUND), so enquiries and /admin are down | blocked | User: restore that project or choose a new Supabase project, then update Vercel env vars and run the migrations |

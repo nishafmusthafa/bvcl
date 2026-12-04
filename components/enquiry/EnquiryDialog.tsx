@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { ArrowLeft, ArrowRight, Check, X } from "lucide-react";
 import { SERVICE_HINTS, SERVICE_OPTIONS, TIMING_OPTIONS } from "@/lib/enquiry-schema";
+import { contact } from "@/lib/content";
 
 export type Draft = {
   requestId: string;
@@ -334,7 +335,11 @@ export default function EnquiryDialog({ isOpen, onClose, source, draft, setDraft
 
               {status === "error" && (
                 <p role="alert" className="mt-6 border border-docket px-4 py-3 text-sm">
-                  {serverError} Please try again, or email us at [EMAIL ADDRESS].
+                  {serverError} Or email us at{" "}
+                  <a href={`mailto:${contact.email}`} className="underline underline-offset-2">
+                    {contact.email}
+                  </a>
+                  .
                 </p>
               )}
             </>
